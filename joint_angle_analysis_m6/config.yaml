@@ -1,0 +1,43 @@
+video:
+  path: data/raw/VID-20261123-WA0002.mp4
+  frame_step: 1
+  contact_sheet_every: 15
+  contact_sheet_cols: 6
+
+# Milestone 3
+landmarks:
+  model_path: models/pose_landmarker_heavy.task
+  visibility_threshold: 0.5   # below this a landmark is flagged low_visibility (not removed)
+  # Inclusive. Set from the data: every large hip/shoulder jump (other than a blip at frame 2)
+  # falls in 171-201, where the skeleton sits on the car seat instead of the worker.
+  not_measurable_frames: [170, 205]
+
+# Milestone 4: three-point joint angles (vertex is the middle landmark)
+angles:
+  elbow_left:     [LEFT_SHOULDER, LEFT_ELBOW, LEFT_WRIST]
+  elbow_right:    [RIGHT_SHOULDER, RIGHT_ELBOW, RIGHT_WRIST]
+  shoulder_left:  [LEFT_HIP, LEFT_SHOULDER, LEFT_ELBOW]
+  shoulder_right: [RIGHT_HIP, RIGHT_SHOULDER, RIGHT_ELBOW]
+  hip_right:      [RIGHT_SHOULDER, RIGHT_HIP, RIGHT_KNEE]
+  knee_right:     [RIGHT_HIP, RIGHT_KNEE, RIGHT_ANKLE]
+  # left hip/knee dropped: left knee/ankle visibility is ~99-100% low in this video
+
+# Provisional reporting segments (inclusive start, inclusive end; null = end of video)
+segments:
+  side_view:     [0, 169]
+  not_measurable: [170, 205]
+  turn:          [206, 224]
+  rear_view:     [225, null]
+
+filtering:
+  max_gap_frames: 5
+  butterworth_cutoff_hz: 6
+  butterworth_order: 4
+  # Milestone 5 (3D = main angle, 2D processed identically for comparison only)
+  main_mode: 3d
+  hampel_window: 9            # frames (odd); spike detection inside each valid run
+  hampel_sigma: 3.0
+  hampel_min_deviation_deg: 8 # floor so near-zero MAD cannot flag small wiggles (assumption)
+  max_velocity_deg_s: 600     # plausibility limit; jumps above it are FLAGGED, not removed (assumption)
+  min_run_frames: 15          # runs shorter than this are not filtered (left NaN, flagged)
+  split_runs_at_segments: [trunk_incl]   # trunk meaning changes side->rear, so never filter across it

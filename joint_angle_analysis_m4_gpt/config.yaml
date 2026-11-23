@@ -1,0 +1,21 @@
+video:
+  path: data/raw/VID-20261123-WA0002.mp4
+  frame_step: 1            # save every Nth frame to data/frames
+  contact_sheet_every: 15  # one thumbnail per N frames (~0.5 s at 30 fps)
+  contact_sheet_cols: 6
+
+# Used from Milestone 4 onward
+angles:
+  elbow_right: [RIGHT_SHOULDER, RIGHT_ELBOW, RIGHT_WRIST]
+  elbow_left:  [LEFT_SHOULDER, LEFT_ELBOW, LEFT_WRIST]
+  knee_right:  [RIGHT_HIP, RIGHT_KNEE, RIGHT_ANKLE]
+  knee_left:   [LEFT_HIP, LEFT_KNEE, LEFT_ANKLE]
+  hip_right:   [RIGHT_SHOULDER, RIGHT_HIP, RIGHT_KNEE]
+  hip_left:    [LEFT_SHOULDER, LEFT_HIP, LEFT_KNEE]
+  shoulder_right: [RIGHT_HIP, RIGHT_SHOULDER, RIGHT_ELBOW]
+  shoulder_left:  [LEFT_HIP, LEFT_SHOULDER, LEFT_ELBOW]
+
+filtering:
+  max_gap_frames: 5
+  butterworth_cutoff_hz: 6
+  butterworth_order: 4
