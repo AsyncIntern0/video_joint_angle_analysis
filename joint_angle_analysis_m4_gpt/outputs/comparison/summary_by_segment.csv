@@ -1,0 +1,13 @@
+model,segment,frames,detected_%,arm_conf>=0.5_%,leg_conf>=0.5_%,jitter_median,jitter_p95,multi_person_frames
+mediapipe_heavy,side (0-179),180,99.4,68.1,56.6,0.0167,0.1154,0
+mediapipe_heavy,occluded/turn (180-224),45,93.3,56.3,35.6,0.0503,0.2801,0
+mediapipe_heavy,rear (225-end),117,100.0,59.0,33.3,0.0131,0.0593,0
+yolo11n-pose,side (0-179),180,100.0,98.0,83.6,0.0275,0.1171,179
+yolo11n-pose,occluded/turn (180-224),45,100.0,83.7,41.5,0.0548,2.2686,24
+yolo11n-pose,rear (225-end),117,100.0,71.4,33.3,0.0165,0.0607,19
+yolo11m-pose,side (0-179),180,100.0,95.6,82.9,0.0222,0.0882,179
+yolo11m-pose,occluded/turn (180-224),45,100.0,84.8,41.9,0.0549,1.8786,24
+yolo11m-pose,rear (225-end),117,100.0,77.1,32.9,0.0146,0.0773,14
+yolo11x-pose,side (0-179),180,100.0,90.3,79.7,0.0218,0.0789,174
+yolo11x-pose,occluded/turn (180-224),45,100.0,86.7,38.9,0.0474,0.9393,20
+yolo11x-pose,rear (225-end),117,100.0,68.4,33.3,0.0169,0.0816,14
