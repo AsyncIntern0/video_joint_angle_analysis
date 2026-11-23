@@ -1,0 +1,15 @@
+angle,main,trusted_frames,spikes_removed,frames_interpolated,runs_filtered,frames_in_too_short_runs,frames_filtered,jump_flags,rms_filtered_minus_raw_deg,max_abs_filtered_minus_raw_deg
+elbow_left_3d,True,87,0,1,2,15,73,0,0.88,2.04
+elbow_left_2d,False,87,0,1,2,15,73,0,0.69,1.92
+elbow_right_3d,True,161,1,1,2,0,161,0,1.8,15.7
+elbow_right_2d,False,161,3,2,2,0,160,0,3.26,29.15
+shoulder_left_3d,True,159,3,1,1,21,136,0,0.64,2.82
+shoulder_left_2d,False,159,1,0,1,22,136,0,0.36,1.26
+shoulder_right_3d,True,170,1,1,1,0,170,0,1.05,6.21
+shoulder_right_2d,False,170,0,0,1,0,170,0,0.62,3.46
+hip_right_3d,True,129,0,0,1,0,129,0,0.71,2.47
+hip_right_2d,False,129,0,0,1,0,129,0,0.27,1.18
+knee_right_3d,True,94,0,10,1,0,104,0,0.57,2.02
+knee_right_2d,False,94,0,10,1,0,104,0,0.3,0.82
+trunk_incl_3d,True,306,0,0,2,0,306,0,0.3,1.69
+trunk_incl_2d,False,306,0,0,2,0,306,0,0.17,0.67

@@ -1,0 +1,12 @@
+{
+  "file": "VID-20261123-WA0002.mp4",
+  "codec": "h264",
+  "width": 854,
+  "height": 480,
+  "fps_nominal": 30.005147081760615,
+  "fps_avg": 30.005147081760615,
+  "frames_reported": 342,
+  "frames_opencv": 342,
+  "duration_s": 11.398044,
+  "rotation_tag": 0
+}

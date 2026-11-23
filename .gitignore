@@ -1,0 +1,26 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Raw video files
+*.mp4
+*.avi
+*.mov
+
+# Generated outputs
+
+
+# IDE
+.vscode/
+# YOLO model weights
+*.pt
+*.pth
+*.onnx
