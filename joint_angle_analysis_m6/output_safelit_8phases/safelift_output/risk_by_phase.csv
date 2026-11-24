@@ -1,0 +1,7 @@
+phase,videos,mean_duration_s,mean_trunk_p95_deg,mean_left_shoulder_p95_deg,mean_risk_score,mean_high_posture_s,videos_where_riskiest,videos_with_enough_valid_frames
+REACH_TO_ORIGIN,7,0.45,30.7,72.81,6.14,0.38,0,7
+GRASP_AT_ORIGIN,8,0.86,40.53,80.71,6.5,0.86,3,8
+LIFT_AND_CARRY,8,0.91,33.03,69.81,6.0,0.52,0,8
+LOWER_TO_DESTINATION,8,1.05,35.36,74.56,6.25,0.75,0,8
+PLACE_AT_DESTINATION,8,1.41,42.26,81.66,6.5,1.41,5,8
+RECOVER,8,0.45,35.51,71.96,6.0,0.37,0,8

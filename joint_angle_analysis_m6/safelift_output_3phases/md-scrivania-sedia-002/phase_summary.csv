@@ -1,0 +1,4 @@
+video,phase3,start_s,end_s,duration_s,frames,frames_not_measurable,trunk_valid_frames,trunk_min,trunk_mean,trunk_max,trunk_p95,shoulder_left_valid_frames,shoulder_left_min,shoulder_left_mean,shoulder_left_max,shoulder_left_p95,shoulder_right_valid_frames,shoulder_right_min,shoulder_right_mean,shoulder_right_max,shoulder_right_p95,asym_valid_frames,asym_mean_deg,asym_max_abs_deg,trunk_score,arm_score,risk_score,arm_score_available,high_posture_s,carry_too_short
+md-scrivania-sedia-002,LIFTING,1.0013,2.1696,1.1682,35,0,35,12.7725,22.641,25.4623,25.314,35,48.5824,55.776,57.117,56.9738,0,,,,,0,,,3.0,3.0,6.0,True,1.1682,False
+md-scrivania-sedia-002,CARRYING,2.1696,2.9372,0.7677,23,0,23,1.4488,6.1261,19.424,16.9708,23,49.6622,55.8262,66.2204,64.4673,0,,,,,0,,,2.0,3.0,5.0,True,0.7677,False
+md-scrivania-sedia-002,PLACING,2.9372,4.9065,1.9693,59,0,59,1.7264,28.9387,37.425,37.2616,59,67.5761,95.2883,102.8418,102.6491,0,,,,,0,,,3.0,4.0,7.0,True,1.9693,False

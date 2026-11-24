@@ -1,0 +1,4 @@
+video,phase3,start_s,end_s,duration_s,frames,frames_not_measurable,trunk_valid_frames,trunk_min,trunk_mean,trunk_max,trunk_p95,shoulder_left_valid_frames,shoulder_left_min,shoulder_left_mean,shoulder_left_max,shoulder_left_p95,shoulder_right_valid_frames,shoulder_right_min,shoulder_right_mean,shoulder_right_max,shoulder_right_p95,asym_valid_frames,asym_mean_deg,asym_max_abs_deg,trunk_score,arm_score,risk_score,arm_score_available,high_posture_s,carry_too_short
+md-scrivania-terra-001,LIFTING,0.0,1.1348,1.1348,34,0,34,21.2758,57.9184,71.448,71.42,34,42.3536,74.7645,92.5325,92.4317,0,,,,,0,,,4.0,4.0,8.0,True,1.1348,False
+md-scrivania-terra-001,CARRYING,1.1348,1.5688,0.4339,13,0,13,5.1886,9.9282,18.9327,17.6945,13,41.8153,44.783,50.4814,49.2527,0,,,,,0,,,2.0,3.0,5.0,True,0.1335,False
+md-scrivania-terra-001,PLACING,1.5688,3.6382,2.0694,62,0,62,5.244,25.7061,32.0431,31.9849,62,52.7751,89.9532,98.7763,98.3122,0,,,,,0,,,3.0,4.0,7.0,True,2.0694,False

@@ -1,0 +1,13 @@
+feature,annotation_variable,n_events,spearman_rho,p_value
+trunk_mean,H_cm,16,0.0,1.0
+trunk_mean,hand_height_cm,16,-0.307,0.248
+trunk_mean,box_height_cm,16,-0.307,0.248
+trunk_max,H_cm,16,0.0,1.0
+trunk_max,hand_height_cm,16,-0.307,0.248
+trunk_max,box_height_cm,16,-0.307,0.248
+shoulder_left_mean,H_cm,16,0.651,0.006
+shoulder_left_mean,hand_height_cm,16,0.46,0.073
+shoulder_left_mean,box_height_cm,16,0.46,0.073
+shoulder_left_max,H_cm,16,0.651,0.006
+shoulder_left_max,hand_height_cm,16,0.46,0.073
+shoulder_left_max,box_height_cm,16,0.46,0.073
