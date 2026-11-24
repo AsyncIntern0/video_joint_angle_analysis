@@ -11,7 +11,7 @@ __pycache__/
 .env
 
 # Raw video files
-
+*.zip
 *.avi
 *.mov
 
@@ -23,3 +23,6 @@ __pycache__/
 *.pt
 *.pth
 *.onnx
+
+# Large datasets
+SAFELIFT_DATASET/*.zip
